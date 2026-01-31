@@ -1,0 +1,99 @@
+{
+    "License Key": "",
+    "Global": {
+        "Target Mode": "Select"
+    },
+    "Checks": {
+        "Silent": ["Knocked", "Grabbed", "Self Knocked"],
+        "Camera Aimbot": ["Knocked", "Grabbed", "Self Knocked"]
+    },
+    "KeyBinds": {
+        "Silent": "C",
+        "Trigger Bot": "C",
+        "Camera Aimbot": "C",
+        "Walk Speed": "G",
+        "ESP": "P"
+    },
+    "Combat": {
+        "Silent": {
+            "Enabled": true,
+            "Hit Part": "HumanoidRootPart",
+            "Prediction": { "X": [0, 0], "Y": [0, 0] },
+            "Nearest Point": { "Enabled": true, "Scale": 5 }
+        },
+        "Camera Aimbot": {
+            "Enabled": true,
+            "Hit Part": "HumanoidRootPart",
+            "Easing": "Linear",
+            "Smoothing": 50,
+            "Prediction": { "X": [0, 0], "Y": [0, 0] }
+        },
+        "Trigger Bot": {
+            "Enabled": true,
+            "Delay": 0,
+            "Activation": { "Style": "FOV", "Mode": "Toggle" },
+            "Delay Modification": {
+                "Enabled": true,
+                "Mode": "Delay",
+                "[Double-Barrel SG]": 0,
+                "[Revolver]": 0,
+                "[TacticalShotgun]": 0
+            }
+        }
+    },
+    "FOV Modification": {
+        "Silent": { "Visual": false, "X": [0, 0], "Y": [0, 0] },
+        "Trigger Bot": { "Visual": false, "X": [0, 0], "Y": [0, 0] },
+        "Camera Aimbot": { "Visual": false, "X": [0, 0], "Y": [0, 0] },
+        "ESP": {
+            "Enabled": true,
+            "Target Color": "Color3.fromRGB(0, 191, 0)",
+            "Normal Color": "Color3.fromRGB(0, 0, 0)",
+            "Size": 8,
+            "Position": "Legs",
+            "Distance": 500
+        }
+    },
+    "Gun Modification": {
+        "Enabled": true,
+        "Spread Modification": {
+            "Enabled": true,
+            "[Double-Barrel SG]": 0,
+            "[TacticalShotgun]": 0
+        },
+        "Distance Modification": {
+            "Enabled": true,
+            "Weapons": {
+                "[Double-Barrel SG]": "math.huge",
+                "[Revolver]": "math.huge",
+                "[TacticalShotgun]": "math.huge"
+            }
+        },
+        "Gun Skin Changer": {
+            "Enabled": true,
+            "Weapon": {
+                "[Double-Barrel SG]": "Galaxy",
+                "[Revolver]": "Galaxy",
+                "[TacticalShotgun]": "Galaxy",
+                "[Knife]": "Golden Age Tanto"
+            }
+        },
+        "Hit Modifiers": {
+            "Enabled": true,
+            "Weapon": {
+                "[Double-Barrel SG]": { "Enabled": true, "X": [0, 0], "Y": [0, 0] },
+                "[Revolver]": { "Enabled": true, "X": [0, 0], "Y": [0, 0] },
+                "[TacticalShotgun]": { "Enabled": true, "X": [0, 0], "Y": [0, 0] }
+            },
+            "Rage Modification": {
+                "Enabled": false,
+                "Hit Scan": { "X": [0, 0], "Y": [0, 0] }
+            }
+        }
+    },
+    "Speed Modification": {
+        "Enabled": true,
+        "Multiplier": 300,
+        "Wall Jump": { "Enabled": true, "Multiplier": 45 }
+    }
+}
